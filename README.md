@@ -3,7 +3,7 @@
 An interactive tarot deck featuring Al Pacino's iconic film roles mapped to the 22 Major Arcana cards.
 
 ## Live Demo
-[View the live site here](https://yourusername.github.io/pacino-tarot) *(Update this with your actual URL)*
+[View the live site here](https://justinemay28.github.io/pacino-tarot) *(Update this with your actual URL)*
 
 ## Features
 - **Interactive Cards**: Drag cards around the deck
